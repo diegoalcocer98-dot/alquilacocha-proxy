@@ -1,0 +1,12 @@
+{
+  "name": "alquilacocha-ical-proxy",
+  "version": "1.0.0",
+  "description": "Proxy para sincronizar calendarios Airbnb iCal (sin restricciones CORS)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
